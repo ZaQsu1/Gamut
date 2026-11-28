@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Gamut concept B">
+  <title>Gamut concept B: lens with tone curve and node</title>
+  <g fill="none" stroke="#000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="100"/>
+    <path d="M70 160C116 160 140 96 186 96"/>
+  </g>
+  <circle cx="128" cy="128" r="22" fill="#000"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>Gamut</title><g transform="translate(-38.96 -29.46) scale(1.218)">
+  
+  <g fill="none" stroke="#000" stroke-width="32" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M192.5 63.5A92 92 0 1 0 220 128"/>
+    <path d="M112 166C156 166 156 128 238 128"/>
+  </g>
+  <circle cx="112" cy="166" r="32" fill="#000"/>
+</g></svg>

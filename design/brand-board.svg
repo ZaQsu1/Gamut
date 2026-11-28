@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Gamut brand board</title>
+  <rect width="1600" height="960" fill="#101113"/>
+  <text x="80" y="90" font-size="14" fill="#686D74" letter-spacing="3">GAMUT BRAND BOARD</text>
+  <g transform="translate(80 130) scale(1.9)" color="#86B7A3"><g fill="none" stroke="#86B7A3" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M195.88 60.12A96 96 0 1 0 224 128"/>
+    <path d="M110 164C156 164 156 128 235.4 128"/>
+  </g>
+  <circle cx="110" cy="164" r="24" fill="#86B7A3"/>
+</g>
+  <g transform="translate(640 140) scale(0.5)"><g fill="none" stroke="#E7E8EA" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M195.88 60.12A96 96 0 1 0 224 128"/>
+    <path d="M110 164C156 164 156 128 235.4 128"/>
+  </g>
+  <circle cx="110" cy="164" r="24" fill="#E7E8EA"/>
+
+  <g transform="translate(312,-24)"><g fill="none" stroke="#E7E8EA" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round">
+    <circle cx="48" cy="152" r="40"/>
+    <path d="M88 104V200A40 40 0 0 1 48 240H32"/>
+    <circle cx="172" cy="152" r="40"/>
+    <path d="M212 104V200"/>
+    <path d="M256 200V104M256 144A32 32 0 0 1 320 144V200M320 144A32 32 0 0 1 384 144V200"/>
+    <path d="M428 104V160A32 32 0 0 0 492 160M492 104V200"/>
+    <path d="M544 72V168A24 24 0 0 0 568 192H580M524 112H580"/>
+  </g>
+</g>
+</g>
+  <g transform="translate(640 300) scale(0.5)"><g fill="none" stroke="#86B7A3" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M195.88 60.12A96 96 0 1 0 224 128"/>
+    <path d="M110 164C156 164 156 128 235.4 128"/>
+  </g>
+  <circle cx="110" cy="164" r="24" fill="#86B7A3"/>
+
+  <g transform="translate(312,-24)"><g fill="none" stroke="#86B7A3" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round">
+    <circle cx="48" cy="152" r="40"/>
+    <path d="M88 104V200A40 40 0 0 1 48 240H32"/>
+    <circle cx="172" cy="152" r="40"/>
+    <path d="M212 104V200"/>
+    <path d="M256 200V104M256 144A32 32 0 0 1 320 144V200M320 144A32 32 0 0 1 384 144V200"/>
+    <path d="M428 104V160A32 32 0 0 0 492 160M492 104V200"/>
+    <path d="M544 72V168A24 24 0 0 0 568 192H580M524 112H580"/>
+  </g>
+</g>
+</g>
+  <rect x="620" y="455" width="520" height="170" rx="0" fill="#E7E8EA"/>
+  <g transform="translate(642 476) scale(0.5)"><g fill="none" stroke="#101113" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M195.88 60.12A96 96 0 1 0 224 128"/>
+    <path d="M110 164C156 164 156 128 235.4 128"/>
+  </g>
+  <circle cx="110" cy="164" r="24" fill="#101113"/>
+
+  <g transform="translate(312,-24)"><g fill="none" stroke="#101113" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round">
+    <circle cx="48" cy="152" r="40"/>
+    <path d="M88 104V200A40 40 0 0 1 48 240H32"/>
+    <circle cx="172" cy="152" r="40"/>
+    <path d="M212 104V200"/>
+    <path d="M256 200V104M256 144A32 32 0 0 1 320 144V200M320 144A32 32 0 0 1 384 144V200"/>
+    <path d="M428 104V160A32 32 0 0 0 492 160M492 104V200"/>
+    <path d="M544 72V168A24 24 0 0 0 568 192H580M524 112H580"/>
+  </g>
+</g>
+</g>
+  <text x="1180" y="170" font-size="20" font-weight="700" fill="#E7E8EA">A G whose crossbar is a tone curve.</text>
+  <text x="1180" y="204" font-size="15" fill="#9BA0A7">The ring is the G and the display.</text>
+  <text x="1180" y="228" font-size="15" fill="#9BA0A7">The curve is what brightness, contrast</text>
+  <text x="1180" y="252" font-size="15" fill="#9BA0A7">and gamma actually draw. The node is the</text>
+  <text x="1180" y="276" font-size="15" fill="#9BA0A7">point you drag.</text>
+  <g transform="translate(1180 340)">
+    <rect width="96" height="96" rx="0" fill="#101113" stroke="#2A2D31" stroke-width="2"/>
+    <g transform="translate(48 48) scale(0.26) translate(-128 -128)"><g fill="none" stroke="#86B7A3" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M195.88 60.12A96 96 0 1 0 224 128"/>
+    <path d="M110 164C156 164 156 128 235.4 128"/>
+  </g>
+  <circle cx="110" cy="164" r="24" fill="#86B7A3"/>
+</g>
+    <rect x="124" y="32" width="48" height="48" rx="0" fill="#101113" stroke="#2A2D31" stroke-width="1.5"/>
+    <g transform="translate(148 56) scale(0.15) translate(-128 -128)"><g fill="none" stroke="#86B7A3" stroke-width="32" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M192.5 63.5A92 92 0 1 0 220 128"/>
+    <path d="M112 166C156 166 156 128 238 128"/>
+  </g>
+  <circle cx="112" cy="166" r="32" fill="#86B7A3"/>
+</g>
+    <rect x="196" y="48" width="32" height="32" rx="0" fill="#101113" stroke="#2A2D31" stroke-width="1"/>
+    <g transform="translate(212 64) scale(0.1) translate(-128 -128)"><g fill="none" stroke="#86B7A3" stroke-width="32" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M192.5 63.5A92 92 0 1 0 220 128"/>
+    <path d="M112 166C156 166 156 128 238 128"/>
+  </g>
+  <circle cx="112" cy="166" r="32" fill="#86B7A3"/>
+</g>
+  </g>
+  <text x="1180" y="480" font-size="13" fill="#686D74">App icon at 96, 48 and 32 px</text>
+  <text x="80" y="680" font-size="14" fill="#686D74" letter-spacing="3">PALETTE (FROM THE APP)</text>
+  <rect x="80" y="700" width="132" height="120" rx="0" fill="#101113" stroke="#25282C"/><text x="92" y="790" font-size="14" font-weight="600" fill="#E7E8EA">bg</text><text x="92" y="810" font-size="12" fill="#E7E8EA" opacity=".8">#101113</text><rect x="224" y="700" width="132" height="120" rx="0" fill="#0C0D0F" stroke="#25282C"/><text x="236" y="790" font-size="14" font-weight="600" fill="#E7E8EA">sidebar</text><text x="236" y="810" font-size="12" fill="#E7E8EA" opacity=".8">#0C0D0F</text><rect x="368" y="700" width="132" height="120" rx="0" fill="#16181B" stroke="#25282C"/><text x="380" y="790" font-size="14" font-weight="600" fill="#E7E8EA">card</text><text x="380" y="810" font-size="12" fill="#E7E8EA" opacity=".8">#16181B</text><rect x="512" y="700" width="132" height="120" rx="0" fill="#1E2125" stroke="#25282C"/><text x="524" y="790" font-size="14" font-weight="600" fill="#E7E8EA">control</text><text x="524" y="810" font-size="12" fill="#E7E8EA" opacity=".8">#1E2125</text><rect x="656" y="700" width="132" height="120" rx="0" fill="#E7E8EA" stroke="#25282C"/><text x="668" y="790" font-size="14" font-weight="600" fill="#101113">text</text><text x="668" y="810" font-size="12" fill="#101113" opacity=".8">#E7E8EA</text><rect x="800" y="700" width="132" height="120" rx="0" fill="#9BA0A7" stroke="#25282C"/><text x="812" y="790" font-size="14" font-weight="600" fill="#101113">textDim</text><text x="812" y="810" font-size="12" fill="#101113" opacity=".8">#9BA0A7</text><rect x="944" y="700" width="132" height="120" rx="0" fill="#86B7A3" stroke="#25282C"/><text x="956" y="790" font-size="14" font-weight="600" fill="#0D1411">accent</text><text x="956" y="810" font-size="12" fill="#0D1411" opacity=".8">#86B7A3</text><rect x="1088" y="700" width="132" height="120" rx="0" fill="#9AC6B3" stroke="#25282C"/><text x="1100" y="790" font-size="14" font-weight="600" fill="#0D1411">accentHover</text><text x="1100" y="810" font-size="12" fill="#0D1411" opacity=".8">#9AC6B3</text><rect x="1232" y="700" width="132" height="120" rx="0" fill="#D6A85A" stroke="#25282C"/><text x="1244" y="790" font-size="14" font-weight="600" fill="#0D1411">warn</text><text x="1244" y="810" font-size="12" fill="#0D1411" opacity=".8">#D6A85A</text><rect x="1376" y="700" width="132" height="120" rx="0" fill="#C97B7B" stroke="#25282C"/><text x="1388" y="790" font-size="14" font-weight="600" fill="#0D1411">danger</text><text x="1388" y="810" font-size="12" fill="#0D1411" opacity=".8">#C97B7B</text>
+  <text x="80" y="880" font-size="14" fill="#9BA0A7">Interface: Segoe UI. Wordmark: drawn geometric lowercase. Sage is the only accent.</text>
+</svg>

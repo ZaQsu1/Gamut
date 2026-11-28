@@ -1,0 +1,2 @@
+// Application icon (resource id 1). Windows picks the best size from the multi size ICO.
+1 ICON "assets\\logo\\gamut.ico"

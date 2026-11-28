@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gamut interface mockup</title>
+<style>
+:root{
+  --bg:#101113; --sidebar:#0C0D0F; --line:#25282C; --line-strong:#3A3E44;
+  --control:#1E2125; --control-hover:#282C31; --track:#2A2D31;
+  --text:#E7E8EA; --dim:#9BA0A7; --faint:#7C8189;
+  --accent:#86B7A3; --accent-hover:#9AC6B3; --on-accent:#0D1411;
+  --mono:Consolas,"Cascadia Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;border-radius:0}
+html,body{margin:0;background:#08090A;color:var(--text);font:14px/1.4 "Segoe UI",system-ui,sans-serif}
+.stage{min-height:100vh;display:grid;place-items:center;padding:16px}
+.window{position:relative;width:min(960px,100%);min-height:600px;display:grid;grid-template-columns:220px 1fr;background:var(--bg);border:1px solid var(--line)}
+.window::after{content:"";position:absolute;right:3px;bottom:3px;width:12px;height:12px;background:linear-gradient(135deg,transparent 50%,var(--line-strong) 50%);pointer-events:none}
+.sidebar{background:var(--sidebar);border-right:1px solid var(--line);padding:20px 0;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:10px;padding:0 20px 20px;border-bottom:1px solid var(--line)}
+.brand svg{width:26px;height:26px;color:var(--accent)}
+.brand b{font-size:16px;letter-spacing:.02em}
+.label{font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);padding:20px 20px 8px}
+.item{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;min-height:34px;padding:0 20px;color:var(--dim);cursor:pointer}
+.item:hover,.item[aria-current="true"]{color:var(--text);background:var(--control)}
+:is(.item,.btn,.toggle,.tab,summary,input[type=range]):focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.sq{width:8px;height:8px;background:var(--accent);flex:none}
+.sq.off{background:transparent;border:1px solid var(--faint)}
+.btn{all:unset;box-sizing:border-box;margin:auto 20px 0;display:flex;align-items:center;justify-content:center;min-height:34px;border:1px solid var(--accent);color:var(--accent);cursor:pointer;font-weight:600}
+.btn:hover{background:var(--accent);color:var(--on-accent)}
+main{display:flex;flex-direction:column;min-width:0}
+.tabs{display:flex;border-bottom:1px solid var(--line-strong);padding:0 24px;gap:2px}
+.tab{all:unset;box-sizing:border-box;padding:0 16px;min-height:34px;display:flex;align-items:center;color:var(--dim);cursor:pointer;border:1px solid transparent;border-bottom:0;position:relative;top:1px}
+.tab:hover{color:var(--text);background:var(--control)}
+.tab[aria-selected="true"]{color:var(--text);background:var(--bg);border-color:var(--line-strong);box-shadow:inset 0 2px 0 var(--accent)}
+.pane{padding:24px 24px 32px}
+.pane[hidden]{display:none}
+h1{margin:0 0 6px;font-size:28px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.status{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:13px;margin-bottom:20px}
+.status .sq{width:6px;height:6px}
+details{margin-top:8px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:30px;padding:0 10px;background:var(--control);border:1px solid var(--line);font:12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:0;height:0;border-left:6px solid var(--faint);border-top:4px solid transparent;border-bottom:4px solid transparent}
+details[open]>summary::before{border-left:4px solid transparent;border-right:4px solid transparent;border-top:6px solid var(--faint);border-bottom:0}
+summary:hover{background:var(--control-hover);color:var(--text)}
+.body{padding:6px 10px 10px;border:1px solid var(--line);border-top:0}
+.row{display:grid;grid-template-columns:120px 1fr 64px;align-items:center;gap:12px;min-height:34px}
+.row output{font:13px var(--mono);text-align:right;background:var(--control);border:1px solid var(--line);padding:2px 6px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;margin:0;background:var(--control);border:1px solid var(--line);outline-offset:2px}
+input[type=range]::-webkit-slider-runnable-track{height:20px;background:transparent}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:10px;height:20px;background:var(--accent);border:0}
+input[type=range]:hover::-webkit-slider-thumb{background:var(--accent-hover)}
+input[type=range]::-moz-range-track{height:20px;background:transparent}
+input[type=range]::-moz-range-thumb{width:10px;height:20px;background:var(--accent);border:0}
+.toggle-row{display:flex;align-items:center;justify-content:space-between;min-height:34px}
+.toggle{all:unset;box-sizing:border-box;width:18px;height:18px;border:1px solid var(--line-strong);background:var(--control);position:relative;cursor:pointer}
+.toggle[aria-checked="true"]{border-color:var(--accent)}
+.toggle[aria-checked="true"]::after{content:"";position:absolute;inset:3px;background:var(--accent)}
+@media (max-width:720px){.window{grid-template-columns:1fr}.sidebar{border-right:0;border-bottom:1px solid var(--line)}.btn{margin:16px 20px 0}.row{grid-template-columns:92px 1fr 56px}.pane{padding:20px 16px}.tabs{padding:0 16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="window" role="application" aria-label="Gamut">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg viewBox="0 0 256 256" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="24"><path d="M195.88 60.12A96 96 0 1 0 224 128"/><path d="M110 164C156 164 156 128 235.4 128"/></g><circle cx="110" cy="164" r="24" fill="currentColor"/></svg>
+        <b>Gamut</b>
+      </div>
+      <div class="label">Games</div>
+      <button class="item" aria-current="true"><span class="sq" title="Enabled"></span>Valorant</button>
+      <button class="item"><span class="sq off" title="Disabled"></span>[game profile]</button>
+      <button class="btn">Add game</button>
+    </aside>
+    <main>
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" id="tab-profile" aria-selected="true" aria-controls="pane-profile">Profile</button>
+        <button class="tab" role="tab" id="tab-settings" aria-selected="false" aria-controls="pane-settings">Settings</button>
+      </div>
+      <div class="pane" id="pane-profile" role="tabpanel" aria-labelledby="tab-profile">
+        <h1>Valorant</h1>
+        <div class="status"><span class="sq"></span>Waiting for this game to come to the front</div>
+        <details open>
+          <summary>Tone</summary>
+          <div class="body">
+            <label class="row"><span>Brightness</span><input type="range" min="-0.2" max="0.2" step="0.001" value="0.03" data-fmt="3"><output></output></label>
+            <label class="row"><span>Contrast</span><input type="range" min="0.7" max="1.3" step="0.001" value="1.08" data-fmt="3"><output></output></label>
+            <label class="row"><span>Gamma</span><input type="range" min="0.6" max="1.8" step="0.001" value="1.00" data-fmt="3"><output></output></label>
+            <label class="row"><span>Temperature</span><input type="range" min="-1" max="1" step="0.01" value="0.10" data-fmt="2"><output></output></label>
+          </div>
+        </details>
+        <details open>
+          <summary>Saturation</summary>
+          <div class="body">
+            <div class="toggle-row"><span id="t1">Control saturation</span><button class="toggle" role="switch" aria-checked="true" aria-labelledby="t1"></button></div>
+            <label class="row"><span>Level</span><input type="range" min="0" max="100" step="1" value="60" data-fmt="pct"><output></output></label>
+          </div>
+        </details>
+        <details>
+          <summary>Channels</summary>
+          <div class="body">
+            <label class="row"><span>Red</span><input type="range" min="0.7" max="1" step="0.001" value="1" data-fmt="3"><output></output></label>
+            <label class="row"><span>Green</span><input type="range" min="0.7" max="1" step="0.001" value="1" data-fmt="3"><output></output></label>
+            <label class="row"><span>Blue</span><input type="range" min="0.7" max="1" step="0.001" value="1" data-fmt="3"><output></output></label>
+          </div>
+        </details>
+      </div>
+      <div class="pane" id="pane-settings" role="tabpanel" aria-labelledby="tab-settings" hidden>
+        <h1>Settings</h1>
+        <div class="status">Applies to all games</div>
+        <details open>
+          <summary>General</summary>
+          <div class="body">
+            <div class="toggle-row"><span id="s1">Live preview while this window is open</span><button class="toggle" role="switch" aria-checked="true" aria-labelledby="s1"></button></div>
+            <div class="toggle-row"><span id="s2">Ignore Start menu and search</span><button class="toggle" role="switch" aria-checked="true" aria-labelledby="s2"></button></div>
+            <div class="toggle-row"><span id="s3">Add known games automatically</span><button class="toggle" role="switch" aria-checked="false" aria-labelledby="s3"></button></div>
+            <div class="toggle-row"><span id="s4">Start with Windows</span><button class="toggle" role="switch" aria-checked="false" aria-labelledby="s4"></button></div>
+          </div>
+        </details>
+      </div>
+    </main>
+  </div>
+</div>
+<script>
+// Values are placeholders for layout review, not real profile data.
+document.querySelectorAll('input[type=range]').forEach(function(r){
+  var o=r.parentElement.querySelector('output');
+  function show(){
+    var v=parseFloat(r.value),f=r.dataset.fmt;
+    o.textContent=f==='pct'?Math.round(v)+'%':v.toFixed(parseInt(f,10));
+  }
+  r.addEventListener('input',show);show();
+});
+document.querySelectorAll('.toggle').forEach(function(t){
+  t.addEventListener('click',function(){t.setAttribute('aria-checked',t.getAttribute('aria-checked')==='true'?'false':'true');});
+});
+document.querySelectorAll('.tab').forEach(function(tab){
+  tab.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){
+      var on=x===tab;x.setAttribute('aria-selected',on?'true':'false');
+      document.getElementById(x.getAttribute('aria-controls')).hidden=!on;
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg fill="#ffffff" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 912 256" role="img" aria-label="Gamut">
+  <title>Gamut</title>
+  <g fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M195.88 60.12A96 96 0 1 0 224 128"/>
+    <path d="M110 164C156 164 156 128 235.4 128"/>
+  </g>
+  <circle cx="110" cy="164" r="24" fill="#ffffff"/>
+
+  <g transform="translate(312,-24)"><g fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round">
+    <circle cx="48" cy="152" r="40"/>
+    <path d="M88 104V200A40 40 0 0 1 48 240H32"/>
+    <circle cx="172" cy="152" r="40"/>
+    <path d="M212 104V200"/>
+    <path d="M256 200V104M256 144A32 32 0 0 1 320 144V200M320 144A32 32 0 0 1 384 144V200"/>
+    <path d="M428 104V160A32 32 0 0 0 492 160M492 104V200"/>
+    <path d="M544 72V168A24 24 0 0 0 568 192H580M524 112H580"/>
+  </g>
+</g>
+</svg>
