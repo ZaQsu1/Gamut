@@ -30,10 +30,6 @@ Windows 10 or 11, x64. Saturation control needs an NVIDIA or AMD GPU with its dr
 
 An optional installer script for Inno Setup is in `installer/setup.iss`. Copy `Gamut.exe` and `vc_redist.x64.exe` next to it before compiling.
 
-## Design
-
-The logo and the interface guidelines are in [`design/DESIGN.md`](design/DESIGN.md).
-
 ## License
 
 MIT, see [`LICENSE`](LICENSE). Dear ImGui is a separate project under its own MIT License, see [`THIRD_PARTY.md`](THIRD_PARTY.md).
